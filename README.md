@@ -26,7 +26,7 @@ A free CarPlay-style screen for your cab: maps, music and video. Because staring
 13 Indian bus liveries for the Coaches DLC. All of the colour, none of the waiting at the bus stand.
 
 <p align="center">
-<img src="assets/fleet.png" width="100%" alt="SBSTC, Shyamoli Paribahan and KSRTC Airavat liveries">
+<img src="assets/liveries.png" width="100%" alt="SBSTC, Shyamoli Paribahan and KSRTC Airavat liveries">
 </p>
 
 **[See all the liveries](https://github.com/SOHAM222YT/soham_ae-indian_coaches_livery)**
