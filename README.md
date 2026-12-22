@@ -29,9 +29,9 @@ A free CarPlay-style screen for your cab: maps, music and video. Because staring
 13 Indian bus liveries for the Coaches DLC. All of the colour, none of the waiting at the bus stand.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/ambaari.webp" width="32%" alt="KSRTC Ambaari Utsav">
-<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/msrtc.webp" width="32%" alt="MSRTC Shivneri">
-<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/hrtc.webp" width="32%" alt="HRTC Himachal">
+<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/sbstc.webp" width="32%" alt="SBSTC South Bengal">
+<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/shyamoli.webp" width="32%" alt="Shyamoli Paribahan">
+<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/wbtc.webp" width="32%" alt="WBTC West Bengal">
 </p>
 
 **[See all the liveries](https://github.com/SOHAM222YT/soham_ae-indian_coaches_livery)**
