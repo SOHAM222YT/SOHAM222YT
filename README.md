@@ -1,10 +1,7 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-carplay-releases/main/assets/readme/banner.jpg" width="900" alt="SOHAM_AE CarPlay navigation screen in a truck">
-
-# Hi, I'm Soham 👋
-
-### I give virtual trucks better screens and virtual buses better paint.
+<img src="assets/banner.png" width="100%" alt="Hi, I'm Soham. Better screens for virtual trucks, better paint for virtual buses.">
+<br><br>
 
 <a href="https://sohamae.in"><img src="https://img.shields.io/badge/website-sohamae.in-0f766e?style=for-the-badge" alt="Website"></a>
 <a href="https://techwalatalks.com"><img src="https://img.shields.io/badge/blog-techwalatalks-0a5fc0?style=for-the-badge" alt="Techwala Talks"></a>
@@ -29,9 +26,7 @@ A free CarPlay-style screen for your cab: maps, music and video. Because staring
 13 Indian bus liveries for the Coaches DLC. All of the colour, none of the waiting at the bus stand.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/sbstc.webp" width="32%" alt="SBSTC South Bengal">
-<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/shyamoli.webp" width="32%" alt="Shyamoli Paribahan">
-<img src="https://raw.githubusercontent.com/SOHAM222YT/soham_ae-indian_coaches_livery/main/assets/liveries/wbtc.webp" width="32%" alt="WBTC West Bengal">
+<img src="assets/fleet.png" width="100%" alt="SBSTC, Shyamoli Paribahan and WBTC liveries">
 </p>
 
 **[See all the liveries](https://github.com/SOHAM222YT/soham_ae-indian_coaches_livery)**
