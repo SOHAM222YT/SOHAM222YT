@@ -1,5 +1,10 @@
 <div align="center">
 
+<a href="https://github.com/SOHAM222YT/SOHAM222YT/blob/main/assets/film.mp4"><img src="assets/film.webp" width="100%" alt="Hi, I'm Soham, and this is what I cooked: moments from the CarPlay film"></a>
+
+**[Watch the film with sound (52 seconds)](https://github.com/SOHAM222YT/SOHAM222YT/blob/main/assets/film.mp4)**
+<br><br>
+
 <img src="assets/banner.png" width="100%" alt="Hi, I'm Soham. Better screens for virtual trucks, better paint for virtual buses.">
 <br><br>
 
